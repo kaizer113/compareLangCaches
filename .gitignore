@@ -1,0 +1,63 @@
+# LangCache Comparison Tool - Git Ignore
+# =======================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Output Files (exclude generated files, but keep examples)
+output_matches.csv
+output_matches[0-9]*.csv
+*.log
+
+# Keep example output files for teammates
+!output_matches.example.csv
+!output_matches*.example.csv
+
+# Sensitive Configuration
+# IMPORTANT: config.py contains API keys and should NOT be committed
+# Use config.example.py as template instead
+config.py
+config.local.py
+
+# Large Data Files (optional - uncomment if you don't want to commit data)
+# transcriptions_uniques.csv
+# Note: Keep transcriptions_uniques.example.csv for teammates
+
+# Temporary Files
+*.tmp
+*.bak
+.cache/
+

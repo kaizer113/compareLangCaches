@@ -1,0 +1,22 @@
+# LangCache Comparison Tool - Python Dependencies
+# ================================================
+
+# Core LangCache library
+langcache>=0.9.0
+
+# HTTP client with async support
+httpx>=0.24.0
+
+# HTTP retry logic for resilience
+httpx-retries>=0.1.0
+
+# Note: Standard library packages used (no installation needed):
+# - csv
+# - json
+# - time
+# - threading
+# - concurrent.futures
+# - statistics
+# - typing
+# - logging
+

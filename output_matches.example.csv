@@ -1,0 +1,4 @@
+similarity,HNSW Hits,HNSW misses,HNSW Hit Ratio %,HNSW Avg Distance,HNSW Median Distance,HNSW Tuned Hits,HNSW Tuned misses,HNSW Tuned Hit Ratio %,HNSW Tuned Avg Distance,HNSW Tuned Median Distance,FLAT hits,FLAT misses,FLAT Hit Ratio %,FLAT Avg Distance,FLAT Median Distance,Different results %
+0.91,6017,3983,60.17,0.9497,0.9476,7003,2997,70.03,0.9512,0.9503,7971,2029,79.71,0.9513,0.9505,47.9
+0.92,5242,4758,52.42,0.9546,0.9531,6161,3839,61.61,0.9560,0.9548,7065,2935,70.65,0.9560,0.9548,41.2
+0.93,4358,5642,43.58,0.9606,0.9595,5272,4728,52.72,0.9612,0.9599,6090,3910,60.90,0.9609,0.9595,34.4
